@@ -24,7 +24,7 @@ The app was styled using the Bootstrap framework.
 3.	While in the same directory path run “**npm start**” to start the frontend of the application which will by default run on port 3000 or in sequence if this port is currently being used.
 4.	Open a command terminal in the backend section of the application and run the command “**node server_a.js**” This will start the backend server which will run of port 4000 by default.
 5.	From the Home screen click on the add link in the top navigation bar to add a car part to the database
-6.	Add the Part Name, image link and make and click “add part”. The part has now been added to the company’s database.
+6.	Add the Part Name, image link, make and part number and click “add part”. The part has now been added to the company’s database.
 7.	To view the current car parts in the company database, navigate to the browse section of the site by clicking the browse link in the top navigation bar.
 8.	From here the user has the option to edit or delete any car part the choose by way of clicking the edit or delete button.
 
